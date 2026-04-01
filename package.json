@@ -7,7 +7,7 @@
     "server": "cd server && npm run dev",
     "dev": "concurrently \"npm run server\" \"npm run client\"",
     "build:client": "cd client && npm run build",
-    "build:server": "cd server && npm run build",
+    "build:server": "echo \"Server build step skipped (Node.js runtime)\"",
     "build": "npm run build:client && npm run build:server",
     "start": "cd server && npm start"
   },

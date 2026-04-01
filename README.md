@@ -426,7 +426,7 @@ CLOUDINARY_API_SECRET=
 Optional frontend variables used in the client:
 
 ```env
-VITE_API_URL=http://localhost:5000/api
+VITE_API_URL=https://kharkhana-server.vercel.app/api
 VITE_FIREBASE_API_KEY=
 VITE_FIREBASE_AUTH_DOMAIN=
 VITE_FIREBASE_PROJECT_ID=
