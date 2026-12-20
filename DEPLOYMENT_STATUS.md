@@ -121,14 +121,14 @@ NODE_ENV=production
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
 SMTP_USER=horttia722@gmail.com
-SMTP_PASS=bird ipbk ocby xzbc
+SMTP_PASS=<set-in-environment>
 CLOUDINARY_CLOUD_NAME=dhoyu0al2
-CLOUDINARY_API_KEY=735567644359478
-CLOUDINARY_API_SECRET=Sug1r7yghnvOw2oyyjCDS-eeW1I
-SSLCOMMERZ_STORE_ID=khark69666767ca60e
-SSLCOMMERZ_STORE_PASSWORD=khark69666767ca60e@ssl
+CLOUDINARY_API_KEY=<set-in-environment>
+CLOUDINARY_API_SECRET=<set-in-environment>
+SSLCOMMERZ_STORE_ID=<set-in-environment>
+SSLCOMMERZ_STORE_PASSWORD=<set-in-environment>
 SSLCOMMERZ_SANDBOX=true
-REACT_APP_IMGBB_API_KEY=62bbe47d05dd090c9c88a179ecc94351
+REACT_APP_IMGBB_API_KEY=<set-in-environment>
 APP_NAME=Karkhana.shop
 ```
 
@@ -137,7 +137,7 @@ APP_NAME=Karkhana.shop
 VITE_API_URL=https://kharkhana-server.vercel.app/api
 VITE_APP_NAME=Karkhana.shop
 VITE_APP_VERSION=1.0.0
-VITE_IMGBB_API_KEY=62bbe47d05dd090c9c88a179ecc94351
+VITE_IMGBB_API_KEY=<set-in-environment>
 ```
 
 ---
@@ -197,3 +197,5 @@ The CORS configuration now allows any `karkhana*.vercel.app` domain, which inclu
 ---
 
 **Status**: ✅ Code is ready. Just need to deploy!
+
+> Security notice: never commit deployment credentials. Previously exposed credentials must be revoked/rotated; use the hosting provider's environment settings. Removing values from this file does not remove prior Git history.

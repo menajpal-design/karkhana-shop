@@ -57,7 +57,7 @@
    Add these variables (copy from `server/.env`):
    
    ```
-   MONGODB_URI=mongodb+srv://horttia722_db_user:ReIK8C7N10gPjWqS@cluster0.fokfgid.mongodb.net/karkhana?retryWrites=true&w=majority
+   MONGODB_URI=<set-in-environment>
    JWT_SECRET=your_jwt_secret_here_change_in_production
    JWT_EXPIRE=7d
    NODE_ENV=production
@@ -66,20 +66,20 @@
    SMTP_HOST=smtp.gmail.com
    SMTP_PORT=587
    SMTP_USER=horttia722@gmail.com
-   SMTP_PASS=bird ipbk ocby xzbc
+   SMTP_PASS=<set-in-environment>
    
    # Cloudinary
    CLOUDINARY_CLOUD_NAME=dhoyu0al2
-   CLOUDINARY_API_KEY=735567644359478
-   CLOUDINARY_API_SECRET=Sug1r7yghnvOw2oyyjCDS-eeW1I
+   CLOUDINARY_API_KEY=<set-in-environment>
+   CLOUDINARY_API_SECRET=<set-in-environment>
    
    # Payment Gateway
-   SSLCOMMERZ_STORE_ID=khark69666767ca60e
-   SSLCOMMERZ_STORE_PASSWORD=khark69666767ca60e@ssl
+   SSLCOMMERZ_STORE_ID=<set-in-environment>
+   SSLCOMMERZ_STORE_PASSWORD=<set-in-environment>
    SSLCOMMERZ_SANDBOX=true
    
    # Other
-   REACT_APP_IMGBB_API_KEY=62bbe47d05dd090c9c88a179ecc94351
+   REACT_APP_IMGBB_API_KEY=<set-in-environment>
    APP_NAME=Karkhana.shop
    
    # IMPORTANT: Set this to your ACTUAL frontend URL after deploying frontend
@@ -118,7 +118,7 @@
    VITE_API_URL=https://YOUR-ACTUAL-SERVER-URL.vercel.app/api
    VITE_APP_NAME=Karkhana.shop
    VITE_APP_VERSION=1.0.0
-   VITE_IMGBB_API_KEY=62bbe47d05dd090c9c88a179ecc94351
+   VITE_IMGBB_API_KEY=<set-in-environment>
    ```
 
 4. **Note your frontend deployment URL**
@@ -247,3 +247,5 @@
 6. Test the application
 
 **Good luck with your deployment! 🚀**
+
+> Security notice: never commit deployment credentials. Previously exposed credentials must be revoked/rotated; use the hosting provider's environment settings. Removing values from this file does not remove prior Git history.

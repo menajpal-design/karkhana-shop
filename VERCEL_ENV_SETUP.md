@@ -10,7 +10,7 @@ The backend is returning 500 errors on production. This is likely because **envi
 You must set these in your Vercel project dashboard (**Settings → Environment Variables**):
 
 ```
-MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/dbname
+MONGODB_URI=<set-in-environment>
 JWT_SECRET=your-secret-key-here-make-it-long-and-random
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
@@ -49,7 +49,7 @@ ADMIN_EMAIL=admin@karkhana.shop
 1. In Vercel Dashboard → Settings → Environment Variables
 2. Click "Add New"
 3. **Name**: `MONGODB_URI`
-4. **Value**: `mongodb+srv://myuser:mypass@cluster0.xyz.mongodb.net/karkhana`
+4. **Value**: `<set-mongodb-uri-in-environment>`
 5. **Environments**: Check all three (Production, Preview, Development)
 6. Click "Add"
 
@@ -127,3 +127,5 @@ The server will:
 3. ✅ Redeploy the backend
 4. ✅ Test login at https://karkhana-react.vercel.app
 5. ✅ Verify no CORS errors in browser console
+
+> Security notice: never commit deployment credentials. Previously exposed credentials must be revoked/rotated; use the hosting provider's environment settings. Removing values from this file does not remove prior Git history.

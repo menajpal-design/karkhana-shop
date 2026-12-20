@@ -36,7 +36,7 @@ NODE_ENV=development
 # MongoDB Configuration
 MONGODB_URI=mongodb://localhost:27017/karkhana-shop
 # Or use MongoDB Atlas:
-# MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/karkhana-shop
+# MONGODB_URI=<set-mongodb-uri-in-environment>
 
 # JWT Configuration
 JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
@@ -119,7 +119,7 @@ Example minimal `.env` for server:
 ```env
 PORT=5000
 MONGODB_URI=mongodb://localhost:27017/karkhana-shop
-JWT_SECRET=my-secret-key-12345
+JWT_SECRET=<set-in-environment>
 FRONTEND_URL=http://localhost:5173
 ```
 
@@ -178,3 +178,5 @@ Once the server is running, you can test the API endpoints:
 - And many more...
 
 Check the routes files in `server/src/routes/` for all available endpoints.
+
+> Security notice: never commit deployment credentials. Previously exposed credentials must be revoked/rotated; use the hosting provider's environment settings. Removing values from this file does not remove prior Git history.
